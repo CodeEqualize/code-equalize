@@ -1019,7 +1019,7 @@ export function getPanelHtml(
         <div class="code-block">
           <pre class="code-pre"><code id="fix-code" class="language-${codeLanguage}">${highlightCode(data.fix, data.sourceLanguage)}</code></pre>
           <div class="code-actions">
-            <span class="validation-line">${renderValidation(data.validation)}</span>
+            <span class="validation-line" hidden></span>
             <button
               class="copy-button"
               id="copy-button"
